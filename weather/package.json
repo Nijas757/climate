@@ -1,6 +1,6 @@
 {
   "name": "weather",
-  "homepage":"https://nijas757.github.io/weather-climate",
+  "homepage":"https://github.com/Nijas757/climate",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy":"npm run bulid",
-    "deploy":"gh-pages-d dist"
+    "deploy0":"gh-pages -d bulid"
+   
   },
   "dependencies": {
     "react": "^19.1.1",

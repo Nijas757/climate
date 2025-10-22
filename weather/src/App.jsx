@@ -139,6 +139,7 @@ const search = async () => {
 
   return (
     <>
+ 
       <div className='container'>
         <div className='input-container'>
           <input type="text" className='cityinput' placeholder='Search city' onChange={handlecity} value={text} onKeyDown={handlekeydown} />
@@ -150,6 +151,7 @@ const search = async () => {
 
         <p className='copyright'>Designed by <span>NIJAS</span></p>
       </div>
+      
     </>
   );
 }
